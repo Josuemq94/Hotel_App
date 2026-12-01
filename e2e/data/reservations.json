@@ -1,0 +1,53 @@
+{
+  "valid": {
+    "guestName": "Reserva QA E2E",
+    "email": "{{uniqueEmail}}",
+    "roomType": "deluxe",
+    "guests": 2,
+    "checkInOffsetDays": 21,
+    "nights": 3,
+    "expectedEstimate": "$390",
+    "expectedPrice": "$390"
+  },
+  "invalid": [
+    {
+      "name": "invalidDateRange",
+      "guestName": "Reserva QA Fechas",
+      "roomType": "standard",
+      "guests": 2,
+      "checkInOffsetDays": 25,
+      "nights": -1,
+      "invalidField": null,
+      "expectedTitle": "alerts.reservationSaveFailed.title",
+      "expectedMessage": "alerts.reservationSaveFailed.message"
+    },
+    {
+      "name": "tooManyGuests",
+      "guestName": "Reserva QA Huéspedes",
+      "roomType": "standard",
+      "guests": 11,
+      "checkInOffsetDays": 28,
+      "nights": 2,
+      "invalidField": "guests",
+      "expectedTitle": null,
+      "expectedMessage": null
+    },
+    {
+      "name": "requiredFields",
+      "guestName": "",
+      "checkIn": "",
+      "checkOut": "",
+      "invalidField": "guestName",
+      "expectedTitle": null,
+      "expectedMessage": null
+    }
+  ],
+  "edit": {
+    "guestName": "Reserva QA Editada",
+    "roomType": "suite",
+    "guests": 2,
+    "checkInOffsetDays": 35,
+    "nights": 2,
+    "expectedPrice": "$440"
+  }
+}

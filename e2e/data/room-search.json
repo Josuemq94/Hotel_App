@@ -1,0 +1,27 @@
+{
+  "valid": {
+    "type": "deluxe",
+    "checkInOffsetDays": 14,
+    "nights": 3,
+    "expectedMinimumResults": 1
+  },
+  "invalid": [
+    {
+      "name": "invalidDateRange",
+      "type": "standard",
+      "checkInOffsetDays": 20,
+      "nights": -2,
+      "expectedTitle": "alerts.roomSearchFailed.title",
+      "expectedMessage": "alerts.roomSearchFailed.invalidDates",
+      "invalidField": null
+    },
+    {
+      "name": "missingCheckIn",
+      "type": "standard",
+      "checkOutOffsetDays": 18,
+      "expectedTitle": null,
+      "expectedMessage": null,
+      "invalidField": "checkIn"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "navigation": {
+    "login": "Iniciar sesión",
+    "register": "Registrarse como cliente",
+    "registerLink": "Regístrate como cliente",
+    "createAccount": "Crear cuenta de cliente",
+    "newReservation": "Nueva reserva",
+    "edit": "Editar",
+    "cancel": "Cancelar",
+    "logout": "Cerrar sesión",
+    "confirmReservation": "Confirmar reserva"
+  },
+  "headings": {
+    "landing": "Una estancia para recordar.",
+    "login": "Iniciar sesión",
+    "register": "Crear cuenta",
+    "rooms": "Habitaciones",
+    "reservations": "Mis reservas",
+    "createReservation": "Crear una reserva",
+    "editReservation": "Editar reserva"
+  },
+  "alerts": {
+    "accountCreated": {
+      "title": "Cuenta creada",
+      "message": "Ahora inicia sesión con tu correo y contraseña."
+    },
+    "registrationFailed": {
+      "title": "No se pudo crear la cuenta"
+    },
+    "duplicateEmail": {
+      "message": "Este correo ya está registrado"
+    },
+    "loginFailed": {
+      "title": "No se pudo iniciar sesión",
+      "message": "Correo o contraseña incorrectos"
+    },
+    "loginSuccess": {
+      "title": "Sesión iniciada"
+    },
+    "sessionRequired": {
+      "title": "Sesión requerida"
+    },
+    "reservationCreated": {
+      "title": "Reserva creada"
+    },
+    "reservationEdited": {
+      "title": "Reserva editada"
+    },
+    "reservationSaveFailed": {
+      "title": "No se pudo guardar",
+      "message": "Invalid reservation data"
+    },
+    "roomSearchFailed": {
+      "title": "No se pudo buscar",
+      "invalidDates": "Valid checkIn and checkOut dates are required"
+    },
+    "reservationNotFound": "Reservation not found",
+    "cancelReservation": {
+      "title": "¿Cancelar reserva?",
+      "confirmed": "Reserva cancelada"
+    }
+  },
+  "buttons": {
+    "ok": "OK",
+    "goToLogin": "Ir a iniciar sesión",
+    "confirmCancellation": "Sí, cancelar",
+    "no": "No"
+  },
+  "availability": {
+    "search": "Buscar",
+    "count": "habitación(es) disponible(s)"
+  }
+}
