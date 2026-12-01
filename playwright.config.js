@@ -5,6 +5,7 @@ const { environment } = require("./e2e/config/environment");
 
 module.exports = defineConfig({
   testDir: "./e2e/tests",
+  globalSetup: require.resolve("./e2e/setup/global-setup"),
   fullyParallel: false,
   forbidOnly: Boolean(process.env.CI),
   retries: process.env.CI ? 1 : 0,

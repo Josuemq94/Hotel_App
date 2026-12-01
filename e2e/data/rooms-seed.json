@@ -1,0 +1,7 @@
+{
+  "rooms": [
+    { "number": "E2E-STD-01", "type": "standard", "capacity": 2, "pricePerNight": 80, "status": "available" },
+    { "number": "E2E-DLX-01", "type": "deluxe", "capacity": 4, "pricePerNight": 130, "status": "available" },
+    { "number": "E2E-STE-01", "type": "suite", "capacity": 6, "pricePerNight": 220, "status": "available" }
+  ]
+}
